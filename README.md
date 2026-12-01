@@ -1,2 +1,2 @@
 This is an unofficial theme you can use for the site emeraldchat.com it's a dark theme so it's better for your eyes you can use it on any theme of the site whether it's legacy, classic or modern theme.
-To install it just click this link on tampermonkey directly emerald-black10.user.js
+To install it just click this link on tampermonkey directly [emerald-black10.user.js](https://www.tampermonkey.net/script_installation.php#url=https://github.com/m-z-eng/emeraldchat-black-theme/raw/refs/heads/main/emerald-black10.user.js)
